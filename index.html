@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A heartfelt apology and love letter for Nora.">
+  <title>For Nora ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♡</text></svg>">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader" id="pageLoader">
+    <span class="loader-heart">♡</span>
+  </div>
+
+  <!-- Love Counter -->
+  <div id="loveCounter">
+    <span class="counter-heart">♡</span>
+    <span id="counterNum">0</span> hearts given
+  </div>
+
+  <!-- Love Warmth Overlay (for hold effect) -->
+  <div id="loveWarmth"></div>
+
+  <!-- Floating Petals Container -->
+  <div id="petalsContainer"></div>
+
+  <!-- ==========================================
+       OPENING SCREEN
+       ========================================== -->
+  <section id="opening">
+    <div class="opening-text">
+      <h1 class="opening-line" id="openLine1">Hi Nora.</h1>
+      <p class="opening-line" id="openLine2">I owe you an apology.</p>
+      <p class="opening-line" id="openLine3">For falling asleep while we were talking.</p>
+      <p class="opening-line" id="openLine4">I never meant to leave you waiting.</p>
+    </div>
+    <div class="opening-btn" id="openBtn">
+      <a href="#sorry" id="keepReadingBtn">Keep reading ♡</a>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 1 — I'M SORRY (Envelope)
+       ========================================== -->
+  <section id="sorry" class="fade-section">
+    <div class="content-section">
+      <h2 class="section-title" data-animate>I'm sorry.</h2>
+      <p class="section-subtitle" data-animate>I wrote you something. Open it.</p>
+
+      <!-- Interactive Envelope -->
+      <div class="envelope-wrapper">
+        <div class="envelope" id="envelopeBtn">
+          <div class="envelope-body"></div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-seal">♡</div>
+        </div>
+      </div>
+      <p class="envelope-hint" id="envelopeHint">tap to open</p>
+
+      <!-- Content revealed after envelope opens -->
+      <div class="sorry-content" id="sorryContent">
+        <div style="margin-bottom: 3rem;">
+          <p class="sorry-line" data-animate>I didn't stop replying because I lost interest.</p>
+          <p class="sorry-line" data-animate>I didn't stop replying because I didn't care.</p>
+          <p class="sorry-line" data-animate>I didn't stop replying because I wanted the conversation to end.</p>
+          <p class="sorry-line" data-animate style="color: var(--dusty-rose); font-weight: 500;">I simply fell asleep.</p>
+        </div>
+
+        <div class="section-divider">· · ·</div>
+
+        <p class="letter-paragraph" data-animate>
+          If I had known my eyes were about to close, I would have told you. I would have said goodnight properly. I would have made sure you knew that I wasn't leaving — that I was simply losing the fight against sleep.
+        </p>
+        <p class="letter-paragraph" data-animate>
+          The last thing I would ever want is for you to feel ignored. Because you are anything but ignorable. You are the kind of person whose messages I look forward to. The kind of person whose words make me want to stay awake just a little longer, even when I can barely keep my eyes open.
+        </p>
+        <p class="letter-paragraph" data-animate>
+          You are <em>far too important to me</em> for me to ever dismiss you on purpose. I need you to know that. Not as an excuse — but as the truth.
+        </p>
+        <p class="letter-paragraph" data-animate>
+          So I'm sorry. Genuinely, completely, and with every part of me that should have stayed awake just five more minutes.
+        </p>
+
+        <!-- Secret love note -->
+        <div style="text-align: center; margin-top: 2rem;">
+          <div class="love-note-trigger" data-note="note1">
+            <span class="note-icon">✉</span> a secret for you
+          </div>
+          <div class="love-note-content" id="note1">
+            If I could rewrite that night, I would have fought harder to keep my eyes open. Because every moment talking to you is a moment I never want to end.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 2 — THE GIRL I LOVE
+       ========================================== -->
+  <section id="girl-i-love" class="fade-section">
+    <div class="content-section">
+      <h2 class="section-title" data-animate>The girl I love.</h2>
+
+      <p class="beauty-line" data-animate>You are not just beautiful.</p>
+      <p class="beauty-line" data-animate>You are beautiful in <span class="highlight" data-sparkle>the way you think</span> — carefully, deeply, with a mind that sees the world differently.</p>
+      <p class="beauty-line" data-animate>Beautiful in <span class="highlight" data-sparkle>the way you care</span> — quietly, fiercely, without ever needing to announce it.</p>
+      <p class="beauty-line" data-animate>Beautiful in <span class="highlight" data-sparkle>the way you laugh</span> — the kind of laugh that makes rooms feel warmer and moments feel lighter.</p>
+      <p class="beauty-line" data-animate>Beautiful in <span class="highlight" data-sparkle>the way you make people feel comfortable</span> — like they can breathe a little easier around you.</p>
+      <p class="beauty-line" data-animate>Beautiful in <span class="highlight" data-sparkle>the way you stay genuine</span> — in a world that constantly rewards pretending.</p>
+
+      <div class="section-divider">· · ·</div>
+
+      <p class="letter-paragraph" data-animate>
+        You are someone <em>rare</em>. The kind of person people remember long after conversations end. The kind of person who makes ordinary days feel like they actually matter. The kind of person whose presence changes the temperature of a room — not loudly, but gently, the way sunlight changes a morning.
+      </p>
+      <p class="letter-paragraph" data-animate>
+        You are unforgettable, Nora. Not because you try to be — but because it's simply who you are.
+      </p>
+
+      <!-- Secret love note -->
+      <div style="text-align: center; margin-top: 2rem;">
+        <div class="love-note-trigger" data-note="note2">
+          <span class="note-icon">💌</span> another secret
+        </div>
+        <div class="love-note-content" id="note2">
+          Sometimes I catch myself smiling at my phone for no reason. Then I realize — it's because I was thinking about something you said.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 3 — THE LITTLE THINGS (Flip Cards)
+       ========================================== -->
+  <section id="little-things" class="fade-section">
+    <div class="content-section">
+      <h2 class="section-title" data-animate>The little things.</h2>
+      <p class="section-subtitle" data-animate>Tap each card to reveal what I see. ↓</p>
+
+      <div class="cards-container" id="cardsContainer">
+
+        <div class="flip-card" data-animate data-card="1">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-icon">✧</span>
+              <h3 class="card-title">Your eyes</h3>
+              <span class="card-tap-hint">tap to reveal</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-text">Your eyes are my favorite kind of distraction. The kind of thing I could look at and forget what I was about to say.</p>
+              <span class="card-heart">♡</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" data-animate data-card="2">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-icon">☀</span>
+              <h3 class="card-title">Your smile</h3>
+              <span class="card-tap-hint">tap to reveal</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-text">Your smile feels like sunlight finding its way through clouds. It doesn't ask for attention — it simply earns it.</p>
+              <span class="card-heart">♡</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" data-animate data-card="3">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-icon">❋</span>
+              <h3 class="card-title">Your hair</h3>
+              <span class="card-tap-hint">tap to reveal</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-text">Your hair somehow always looks exactly like it belongs to you and nobody else. Like the universe got that detail perfectly right.</p>
+              <span class="card-heart">♡</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" data-animate data-card="4">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-icon">♪</span>
+              <h3 class="card-title">Your voice</h3>
+              <span class="card-tap-hint">tap to reveal</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-text">Your voice has a softness to it that makes even simple words feel important. The kind of voice that makes silence feel incomplete.</p>
+              <span class="card-heart">♡</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" data-animate data-card="5">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-icon">◌</span>
+              <h3 class="card-title">Your laugh</h3>
+              <span class="card-tap-hint">tap to reveal</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-text">Your laugh has a way of making bad days lose their power. It rewrites the mood of a room without even trying.</p>
+              <span class="card-heart">♡</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" data-animate data-card="6">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-icon">✦</span>
+              <h3 class="card-title">Your personality</h3>
+              <span class="card-tap-hint">tap to reveal</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-text">You have a warmth to you that can't be taught. A quiet magnetism that draws people in and makes them want to stay.</p>
+              <span class="card-heart">♡</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" data-animate data-card="7">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-icon">❊</span>
+              <h3 class="card-title">Your kindness</h3>
+              <span class="card-tap-hint">tap to reveal</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-text">Your kindness isn't performed — it's instinctive. You care about people in ways they don't always see, but always feel.</p>
+              <span class="card-heart">♡</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" data-animate data-card="8">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-icon">♡</span>
+              <h3 class="card-title">Your heart</h3>
+              <span class="card-tap-hint">tap to reveal</span>
+            </div>
+            <div class="flip-card-back">
+              <p class="card-text">Your heart is the most beautiful thing about you. And that's saying something, because everything about you is beautiful.</p>
+              <span class="card-heart">♡</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="cards-progress" id="cardsProgress">0 of 8 revealed</p>
+      <p class="cards-secret" id="cardsSecret">Every little thing about you is worth loving. ♡</p>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 4 — WHAT YOU MEAN TO ME
+       ========================================== -->
+  <section id="what-you-mean" class="fade-section">
+    <div class="content-section">
+      <h2 class="section-title" data-animate>What you mean to me.</h2>
+
+      <p class="letter-paragraph" data-animate>
+        Somewhere between our first conversation and now, you became one of the most important people in my life. I don't think I planned it. I don't think either of us did. It just happened — the way real things always do.
+      </p>
+      <p class="letter-paragraph" data-animate>
+        You are often <em>the first person I want to talk to</em>. When something good happens, you're the first person I want to tell. When something bad happens, you're the first person I want to hear from. When nothing happens at all, you're still the person I find myself thinking about.
+      </p>
+      <p class="letter-paragraph" data-animate>
+        Your messages have this quiet power over my day. A single text from you can take a bad morning and turn it into something worth remembering. I don't think you know how much that matters. I don't think you know how rare that is.
+      </p>
+
+      <!-- Secret love note -->
+      <div style="text-align: center; margin: 2rem 0;">
+        <div class="love-note-trigger" data-note="note3">
+          <span class="note-icon">🤍</span> something I've never said
+        </div>
+        <div class="love-note-content" id="note3">
+          There are nights where I re-read our conversations just because they make me feel close to you, even when you're far away.
+        </div>
+      </div>
+
+      <p class="letter-paragraph" data-animate>
+        I think about you during ordinary moments. When I'm walking somewhere. When I hear a song you might like. When I see something that would make you laugh. You've become part of the background of my thoughts — not as noise, but as warmth.
+      </p>
+      <p class="letter-paragraph" data-animate>
+        Your happiness genuinely matters to me. Not in an abstract way — but in the kind of way where I find myself hoping your day is going well even when we haven't spoken. The kind of way where your sadness becomes something I feel, too.
+      </p>
+      <p class="letter-paragraph" data-animate>
+        Life feels better when you're part of it. Simpler. Brighter. More worth paying attention to. You make the ordinary feel like enough. And I don't think I'll ever stop being grateful for that.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 5 — I LOVE YOU (Interactive)
+       ========================================== -->
+  <section id="i-love-you" class="fade-section">
+    <div class="content-section" style="max-width: 900px;">
+      <h2 class="love-declaration" data-animate>I love you.</h2>
+
+      <!-- Interactive love buttons - click each one -->
+      <p class="section-subtitle" data-animate>Tap each one. I mean every word.</p>
+
+      <div class="love-buttons" id="loveButtons">
+        <button class="love-btn" data-animate data-love="1">I love your eyes.<span class="btn-heart">♡</span></button>
+        <button class="love-btn" data-animate data-love="2">I love your smile.<span class="btn-heart">♡</span></button>
+        <button class="love-btn" data-animate data-love="3">I love your hair.<span class="btn-heart">♡</span></button>
+        <button class="love-btn" data-animate data-love="4">I love your laugh.<span class="btn-heart">♡</span></button>
+        <button class="love-btn" data-animate data-love="5">I love your kindness.<span class="btn-heart">♡</span></button>
+        <button class="love-btn" data-animate data-love="6">I love your heart.<span class="btn-heart">♡</span></button>
+        <button class="love-btn" data-animate data-love="7">I love the way you care.<span class="btn-heart">♡</span></button>
+        <button class="love-btn" data-animate data-love="8">I love the way you make me feel.<span class="btn-heart">♡</span></button>
+        <button class="love-btn" data-animate data-love="9">I love the way you exist.<span class="btn-heart">♡</span></button>
+      </div>
+
+      <!-- Hold to feel my love -->
+      <div class="hold-love-wrapper">
+        <p class="hold-love-hint" data-animate>press and hold to feel my love</p>
+        <div class="hold-love-btn" id="holdLoveBtn">
+          <svg class="hold-ring" viewBox="0 0 132 132">
+            <circle id="holdRing" cx="66" cy="66" r="62"></circle>
+          </svg>
+          ♡
+        </div>
+      </div>
+
+      <div class="love-revelation">
+        <p data-animate>I don't love you because you're perfect.</p>
+        <p data-animate class="emphasis">I love you because you're <em>you</em>.</p>
+      </div>
+
+      <div class="section-divider" style="color: rgba(58, 50, 56, 0.3);">· · ·</div>
+
+      <p class="letter-paragraph" data-animate style="text-align: center;">
+        Loving you doesn't feel like a choice I made. It feels like something that was always going to happen — something I walked into without thinking about it, the way you walk into sunlight.
+      </p>
+      <p class="letter-paragraph" data-animate style="text-align: center;">
+        It's not complicated. It's not heavy. It doesn't feel like carrying something — it feels like breathing. Natural. Effortless. Something my heart does without needing instructions.
+      </p>
+      <p class="letter-paragraph" data-animate style="text-align: center;">
+        You make loving someone feel <em>easy</em>. And I think that's the most beautiful thing anyone could ever do.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 6 — THE FUTURE (Lanterns)
+       ========================================== -->
+  <section id="future" class="fade-section">
+    <div class="content-section">
+      <h2 class="section-title" data-animate>What I hope for.</h2>
+
+      <p class="letter-paragraph" data-animate>
+        I'm not going to make you promises I can't guarantee. That's not how real love works. But I can tell you what I hope for — quietly, honestly, with everything I am.
+      </p>
+
+      <p class="future-wish" data-animate>I hope we keep creating memories together — the kind that don't need photographs to be remembered.</p>
+      <p class="future-wish" data-animate>I hope I can keep making you smile — even on the days when smiling feels hard.</p>
+      <p class="future-wish" data-animate>I hope I can keep being part of your life — not as a chapter, but as a constant.</p>
+      <p class="future-wish" data-animate>I hope every future day with you feels like something worth waking up for.</p>
+
+      <!-- Release a lantern -->
+      <div class="lantern-section">
+        <button class="lantern-btn" id="lanternBtn">
+          <span class="lantern-icon">🏮</span>
+          release a wish into the sky
+        </button>
+      </div>
+
+      <div class="section-divider">· · ·</div>
+
+      <p class="letter-paragraph" data-animate>
+        I don't know everything the future holds. But I know that I want you in it. Every version of it. Every possibility.
+      </p>
+      <p class="letter-paragraph" data-animate>
+        Because a future with you in it is the only one that feels like it's worth imagining.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FINAL LETTER
+       ========================================== -->
+  <section id="final-letter">
+    <div class="letter-container" data-animate>
+      <div class="handwritten">
+        <span class="letter-greeting letter-line" data-animate>Nora,</span>
+        <span class="letter-line" data-animate>I started this website because I wanted to apologize for falling asleep.</span>
+        <span class="letter-line" data-animate>But somewhere along the way, it became a reminder of everything I feel when I think about you.</span>
+        <br>
+        <span class="letter-line" data-animate>You are one of the best things that has happened to me.</span>
+        <span class="letter-line" data-animate>You make ordinary days feel special.</span>
+        <span class="letter-line" data-animate>You make conversations feel effortless.</span>
+        <span class="letter-line" data-animate>You make life feel lighter.</span>
+        <br>
+        <span class="letter-line" data-animate>Thank you for your kindness.</span>
+        <span class="letter-line" data-animate>Thank you for your patience.</span>
+        <span class="letter-line" data-animate>Thank you for your heart.</span>
+        <br>
+        <span class="letter-line" data-animate>Most of all,</span>
+        <span class="letter-line" data-animate>thank you for being you.</span>
+        <br>
+        <span class="letter-line" data-animate>I love you.</span>
+        <span class="letter-line" data-animate>More than these words will ever fully explain.</span>
+      </div>
+      <div class="letter-signature">♡</div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       ENDING — INTERACTIVE STARFIELD
+       ========================================== -->
+  <div class="section-transition transition-to-night"></div>
+
+  <section id="ending">
+    <p class="star-hint">tap the sky to place stars</p>
+
+    <div class="ending-text">
+      <p class="ending-line" id="endLine1">I love you, Nora.</p>
+      <p class="ending-line" id="endLine2">I'm sorry.</p>
+      <p class="ending-line" id="endLine3">Thank you for staying.</p>
+      <p class="ending-line" id="endLine4">And thank you for being the most beautiful part of my world.</p>
+    </div>
+    <div class="ending-heart" id="endHeart">♡</div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
